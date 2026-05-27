@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style2.css">
+
+  
+</head>
+<body>
+
+      <header>
+     <h1>𝐀𝐔𝐑𝐀</h1>
+     <nav>
+
+        <a href="index.html">INICIO</a>
+        <button onclick="cambiar()" id="btn" class="modo">🌞</button>
+     </nav>
+  
+    </header>
+    <!--CODIGO PROPORCIONANO POR LA PAGINA DE EMAILJS-->
+    <form id="form">
+
+  <div class="field">
+    <label for="nombre">Nombre</label>
+    <input type="text" name="nombre" id="nombre">
+  </div>
+
+  <div class="field">
+    <label for="apellido">Apellido</label>
+    <input type="text" name="apellido" id="apellido">
+  </div>
+
+  <div class="field">
+    <label for="telefono">Telefono</label>
+    <input type="text" name="telefono" id="telefono">
+  </div>
+
+  <div class="field">
+    <label for="email">Email</label>
+    <input type="text" name="email" id="email">
+  </div>
+
+  <!--UN CBOBOX PARA SELECCIONAL EL MODO EN EL QUE DESEA SER CONTACTADO/A-->
+  <h2>¿Como desea ser contactado/a?</h2>
+<select  id="contactar" name="cont" class="cmb">
+    <option value="whatsapp">Whatsapp</option>
+    <option value="corre_electronico">Correo electronico</option>
+    <option value="llamada">Llamada</option>
+</select> <br><br>
+
+<!--UN RADIO BUTTON PARA SELECCIONAR EL MOTIVO DEL CONTACTO-->
+<h2>Modo en el que desea ser contactado</h2>
+<div class="rda">
+  <div class="rda">
+  <input type="radio" name="motivo" id="consultas" value="Consultas"> Consultas
+  <input type="radio" name="motivo" id="quejas" value="Quejas"> Quejas
+  <input type="radio" name="motivo" id="sugerencias" value="Sugerencias"> Sugerencias
+</div>
+</div>
+
+  <textarea name="mensaje" id="mensaje" cols="30" rows="5" placeholder="Mensaje"></textarea>
+
+  <!--CHECKBOX PARA SELECCIONAR TERMINOS Y CONDICIONES -->
+
+  <div class="chk">
+    <input type="checkbox" id="chk1">Acepto las politicas de privacidad <br>y condiciones de la empresa.
+
+  </div>
+ 
+   
+   <input type="submit" id="button" value="Enviar" >
+  
+</form>
+
+<script type="text/javascript"
+  src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script type="text/javascript">
+  emailjs.init('gbIychzeSju8W7Gtt')
+</script>
+
+  
+
+<!--AQUI VA EL FOOTER CON SUS ELEMENTOS-->
+<footer>
+  <div class="footer-container">
+
+    <!-- Contacto -->
+    <div class="footer-contact">
+        <p><i class="fa-solid fa-truck"></i> 🚚 Envíos a todo Paraguay <br></p>
+      <p><i class="fa-solid fa-envelope"></i> 📧auraboutiquepy@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i>📱 +595 974 144 854</p> <br><br>
+      
+    </div>
+
+     <!-- Redes sociales -->
+    <div class="footer-social">
+      <a href="https://facebook.com/aura.boutique" target="_blank">Facebook</a>
+      <a href="https://tiktok.com/@aura.boutique" target="_blank">TikTok</a>
+      <a href="https://instagram.com/aura.boutique" target="_blank">Instagram</a>
+    </div>
+
+  </div>
+
+</footer>
+
+ <!--AQUI SE VA EL CODIGO  PARA EL MODAL QUE NOS INDICA QUE FUE ENVIADO CORRECTAMENTE-->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="cerrar()">&times;</span>
+         <label id="lblresultado"></label><br><br><br>
+         <button onclick="cerrar()">Aceptar</button>
+        </div>
+   </div>
+
+
+ <script src="js/script.js"></script>
+</body>
+</html>

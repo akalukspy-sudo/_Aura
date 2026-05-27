@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi página</title>                                                                                                                 
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Contiene toda la parte del header-->
+    <header>
+     <h1>𝐀𝐔𝐑𝐀</h1>
+     <nav>
+     
+        <a href="#seccion1" onclick="mostrarSeccion('seccion1')">Inicio</a>
+        <a href="#seccion2" onclick="mostrarSeccion('seccion2')">Prendas</a> 
+        <a href="#seccion3"onclick="mostrarSeccion('seccion3')" >Galeria</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="#seccion5"onclick="mostrarSeccion('seccion5')" >Desarrolladores</a>
+       
+        <button onclick="cambiar()" id="btn" class="modo">🌞</button>
+     </nav>
+  
+    </header>
+
+  <!--esta es la seccion del banner/inicio-->
+    <section class="seccion1" id="seccion1">
+
+    <div class="banner-img">
+     <img src="img/banner2.jpeg" alt="">
+     <div class="banner-text">
+
+       <span>NUEVA COLECCIÓN</span>
+       <h1>Esencial<br>Natural</h1>
+       <p>Prendas Clasicas para mujeres y hombres <br>que acompañan tu estilo cada día.</p>
+      <a href="https://wa.link/6fg9mh" target="_blank" class="btn-whatsapp">Contactar</a>
+
+    </div>
+   </div>
+  
+    <h2>Productos destacados</h2>
+
+    <div class="cards">
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <img src="img/camisa.webp" alt=""onclick="abrir(this)">
+            <div class="info">
+                <h3>Camisa Beige</h3>
+                <p>100.000 Gs.</p>
+            </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+           
+            <img src="img/sueter.jpg" alt=""onclick="abrir(this)">
+            <div class="info">
+                <h3>Suéter Básico</h3>
+                <p>80.000 GS.</p>
+            </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+           
+            <img src="img/playera.jpg" alt=""onclick="abrir(this)">
+
+            <div class="info">
+                <h3>Playera Oversize</h3>
+                <p>65.000 GS.</p>
+            </div>
+
+        </div>
+        
+
+         <!-- CARD 4 -->
+        <div class="card">
+           
+            <img src="img/camisah2.webp" alt=""onclick="abrir(this)">
+            <div class="info">
+                <h3>Camisa Beige</h3>
+                <p>120.000 GS.</p>
+            </div>
+    </div>
+    </div>
+    
+
+     
+
+
+</section>
+
+<!--AQUI VA LA SECCION DE PRENDAS -->
+<!--SECCION 2 PRODUCTOS -->
+<section id="seccion2">
+
+      <div class="grid">
+    <div class="card">
+        <img src="img/camisa.webp" alt=""  onclick="abrir(this)">
+         <h2>Camisas <br></h2>
+         <h4>Promo 2 x 170.000</h4>
+        <h3>GS.100.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+        </div>
+
+        <div class="card">
+        <img src="img/camisa.jpeg" alt="" onclick="abrir(this)">
+         <h2>Camisa</h2>
+         <h4>Telar suave ideal para ocasiones donde necesitas comodidad y elegancia.</h4>
+        <h3>GS.80.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+        </div>
+
+         <div class="card">
+        <img src="img/camisah2.webp" alt="" onclick="abrir(this)">
+         <h2>Camisa beige</h2>
+        <h3>GS.120.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+        </div>
+
+          <div class="card">
+        <img src="img/hombre2h.jpg" alt=""onclick="abrir(this)" >
+         <h2>Camisa de hilo, elegante y frezca </h2>
+        <h3>GS.150.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+        </div>
+
+       <div class="card">
+        <img src="img/suetergrande.jpeg" alt="" onclick="abrir(this)">
+         <h2>Cardigan trenzado aura</h2>
+         <h4>*Color:Marron/canela. <br>*Detalle:Tejido suave de alta calidad</h4>
+        <h3>GS.160.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+        </div>
+
+        <div class="card">
+        <img src="img/suetercorto.jpeg" alt="" onclick="abrir(this)">
+         <h2>Chaleco de punto trezado clasico </h2>
+        <h3>GS.125.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+         </div>
+
+        <div class="card">
+        <img src="img/sueter.jpg" alt="" onclick="abrir(this)">
+         <h2>Sueter adaptable a todo tipo de cuerpo </h2>
+        <h3>GS.135.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+        </div> 
+
+        <div class="card">
+        <img src="img/bufanda.jpeg" alt=""onclick="abrir(this)" >
+         <h2>Bufanda  </h2>
+        <h3>GS.35.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+        </div>
+
+        <div class="card">
+        <img src="img/img-sueter.jpeg" alt="" onclick="abrir(this)">
+         <h2>Campera con manga engomada</h2>
+        <h3>GS.150.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+        </div>
+
+        <div class="card">
+        <img src="img/sueterb.jpeg" alt="" onclick="abrir(this)">
+         <h2>Sueter overzise</h2>
+         <h3>Tamaño unico adaptable hasta G</h3>
+        <h3>GS.135.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+      </div>
+
+        <div class="card">
+        <img src="img/oversise.jpeg" alt="" onclick="abrir(this)">
+       <h2>Remeras overzise </h2>
+       <h3>Promo 3 x 180.000</h3>
+        <h3>GS.75.000</h3>
+        <a href="https://wa.link/6fg9mh" target="_blank" class="btn-div">Ir a whatsapp</a>
+        </div>
+
+        </div>
+
+
+</section>
+
+<!--Seccion de la galeria de imagen -->
+<section id="seccion3">
+     <h2 class="titulo-galeria">Catálogo</h2>
+
+    <div class="galeria">
+<img src="img/galeria1h.webp" alt="">
+<img src="img/galeria3m.jpg" alt="">
+<img src="img/hombre2h.jpg" alt="">
+<img src="img/galeria2m.jpg" alt="">
+<img src="img/galeria4h.webp" alt="">
+<img src="img/galeria4m.webp" alt="">
+<img src="img/galeria5h.jpg" alt="">
+<img src="img/galeriam5.jpg" alt="">
+<img src="img/galeriah6.jpg" alt="">
+<img src="img/galeria4h.webp" alt="">
+</div>
+</section>
+<!-- La seccion 4 llama a otra pagina donde fue elaborada la parte del contacto para una mejor organizacion-->
+<section id="seccion4">
+ <P>PUEDES CONTACTAR CON NOSOTROS PARA CUALQUIER NECESIDAD!!</P>
+ <a href="contacto.html" target="_blank" class="btn-div">CONTACTO</a>
+
+</section>
+
+<!--AQUI VA NUESTRA INFORMACION PERSONAL DE LOS INVESTIGADORES QUE TMB LLAMA OTRAS PAGINAS QUE CONTIENEN INFORMACION ADICIONAL-->
+<section id="seccion5">
+   <h2 class="titulo-galeria">Investigadores</h2>
+
+      <div class="grid">
+       <div class="card">
+        <img src="img/maria.jpeg" alt="" onclick="abrir(this)">
+         <h2>Maria Stefania Arce Flecha</h2>
+      <p>
+        Estudiante de la carrera de Ingenieria Informarica. <br>
+        20 años de edad. <br>
+        Conocimiento de desarrollo web. <br>
+    
+    </p>
+        <a href="paginacurriculum.html" target="_blank" class="btn-div">Ver perfil completo</a>
+      </div>
+
+        <div class="card">
+        <img src="img/lucas.jpeg" alt="" onclick="abrir(this)">
+       <h2>Lucas Matias Alvarez Escobar</h2>
+         <p>
+        Estudiante de la carrera de Ingenieria Informarica. <br>
+        24 años de edad. <br>
+        Conocimiento de desarrollo web. <br>
+       </p>
+    
+        <a href="curriculum2.html" target="_blank" class="btn-div">Ver perfil completo</a>
+        </div>
+
+        </div>
+
+</section>
+
+
+<!--AQUI VA EL FOOTER CON SUS ELEMENTOS-->
+<footer>
+  <div class="footer-container">
+
+    <!-- Contacto -->
+    <div class="footer-contact">
+        <p><i class="fa-solid fa-truck"></i> 🚚 Envíos a todo Paraguay <br></p>
+        <p><i class="fa-solid fa-envelope"></i> 📧auraboutiquepy@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i>📱 +595 974 144 854</p> <br><br>
+      
+    </div>
+
+     <!-- Redes sociales -->
+    <div class="footer-social">
+      <a href="https://facebook.com/aura.boutique" target="_blank">Facebook</a> 
+<!--El target="_blank" sirve dentro de un enlace sirve para que, al hacer clic,
+ la página se abra en una nueva pestaña o ventana del navegador, en lugar de reemplazar la página actual.-->
+      <a href="https://tiktok.com/@aura.boutique" target="_blank">TikTok</a>
+      <a href="https://instagram.com/aura.boutique" target="_blank">Instagram</a>
+    </div>
+
+  </div>
+</footer>
+
+   <!--AQUI SE VA EL CODIGO DEL MODAL PARA MOSTRAR CADA IMAGEN DE LOS CARDS UTILIZANDO THIS-->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="cerrar" onclick="cerrar()">&times;</span>
+        
+        <div class="modal-imagen">
+        <img id="imgGrande" >
+        </div>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

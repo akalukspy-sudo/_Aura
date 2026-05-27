@@ -1,0 +1,654 @@
+html{
+  /*Permite desplazamiento suave en enlaces internos*/
+    scroll-behavior: smooth;
+}
+
+
+/*MODO CLARO*/
+body{
+    margin: 0;
+    background-color:white;
+    color: #262626;
+    transition: 0.3s;
+    padding-top: 50px; 
+}
+
+header{
+    display: flex;              /* coloca todo en una sola línea */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color:#DED1B6;
+    color: #685341;
+    padding: 10px 20PX;
+    z-index: 1000;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*solucion al header fijo*/
+section,footer{
+      scroll-margin-top: 80px; /* ajusta según la altura de tu header */
+
+}
+
+header h1 {
+  margin: 0;                  /* quita márgenes extra */
+}
+
+
+main{
+    height: 70vh;
+    overflow: auto;
+    padding: 20px;
+    background-color:#DED1B6;;
+
+}
+
+footer{
+    height: 15vh; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 20px;                  /* espacio entre cada elemento */
+    background-color: #DED1B6;
+    color: #685341;
+    text-align: center;
+    padding: 30px;
+ 
+
+}
+/*COLOR DE LAS SECCIONES MODO CLARO*/
+section{
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #FBF8F3;
+}
+
+
+ /* BOTÓN EN MODO CLARO */
+#btn{
+    padding: 8px 12px;
+    cursor: pointer;
+    border: none;
+    background: #DED1B6;              /* fondo claro */
+    color: #685341;                /* texto marrón */
+    border-radius: 50%;            /* circular */
+    font-size: 18px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+
+
+
+/*MODO OSCURO DEL PROGRAMA*/
+.dark{
+    margin: 0;
+    background-color:#DED1B6;
+    color: #3E2F23;
+    transition: 0.3s;
+   
+}
+.dark header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #3E2F23; 
+    color: #F5F5F5;
+    padding: 10px 20px;
+    z-index: 1000;
+    justify-content: space-between;
+    align-items: center;
+
+  
+}
+ .dark footer{
+    height: 15vh;  
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 20px;                  
+    background-color: #3E2F23;
+    color: #F5F5F5; 
+    text-align: center;
+    padding: 30px;
+
+ }
+ .dark main{
+    height: 70vh;
+    overflow: auto;
+    padding: 20px;
+    background-color: #DED1B6; /* igual que body */
+
+ }
+
+/* BOTÓN EN MODO OSCURO */
+.dark #btn {
+    background: #3E2F23;           /* marrón oscuro que combina con #DED1B6 */
+    color: #DED1B6;                /* texto beige para contraste */
+    box-shadow: 0 2px 6px rgba(255,255,255,0.2); /* sombra clara */
+}
+
+.dark section{
+    min-height: 100vh;
+    padding: 20px;
+   background:#A98E79;
+
+}
+/*NAV*/
+header nav{
+
+     display: flex;  
+     gap: 15px;  
+     margin-right: 20px; /* deja espacio antes del botón */
+
+}
+
+nav a{
+    color: #685341;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+/*nav a:hover{
+    text-decoration: underline;/* esta es la linea de subrayado*/
+
+
+.dark nav a {
+    color: #DED1B6; /* enlaces en beige para contraste */
+}
+
+
+/* CONTENEDOR DEL BANNER  DE LA SECCION 1*/
+.banner {
+  width: 100%;          /* ocupa todo el ancho */
+  height: 30vh;         /* 30% de la altura de la ventana */
+  position: relative;
+  overflow: hidden;     /* recorta lo que sobra */
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.banner-img img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;    /* la imagen se recorta para llenar el espacio */
+  display: block;
+}
+
+
+/* TEXTO superpuesto pero sincronizado */
+.banner-text {
+  position: absolute;   /* encima de la imagen */
+  top: 50%;             /* centrado vertical */
+  left: 10%;            /* alineado a la izquierda */
+  transform: translateY(-50%);
+  color: #4b3528;
+  max-width: 500px;
+  z-index: 2;           /* asegura que quede sobre la imagen */
+}
+
+.banner-text span {
+  color: #9a7f6a;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.banner-text h1 {
+  font-size: 80px;
+  line-height: 90px;
+  margin: 20px 0;
+}
+
+.banner-text p {
+  color: #6e5a4b;
+  font-size: 20px;
+  line-height: 32px;
+}
+
+.banner-text button {
+  margin-top: 30px;
+  padding: 16px 35px;
+  border: none;
+  border-radius: 5px;
+  background: #b38763;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.banner-text button:hover {
+  background: #8d6748;
+}
+
+
+/* CONTENEDOR DE PRODUCTOS */
+.productos{
+    padding:40px 60px;
+}
+
+/* TITULO */
+.productos h2{
+    font-size:32px;
+    color:#4b3528;
+    margin-bottom:30px;
+}
+
+/* GRID */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* siempre 4 columnas */
+  gap: 25px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
+    cursor:pointer;
+    position:relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* reparte espacio */
+  height: 100%; /* todas las cards misma altura */
+
+}
+
+/* EFECTO HOVER */
+.card:hover{
+  transform: translateY(-8px);   /* mueve la tarjeta 8px hacia arriba */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15); /* agrega una sombra más grande */
+
+}
+
+/* IMAGEN */
+.card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+/* INFO */
+.info{
+    padding:15px;
+}
+
+.info h3{
+    margin:0;
+    font-size:18px;
+    color:#3b2b22;
+}
+
+.info p{
+    margin-top:8px;
+    color:#8b6f5c;
+    font-size:16px;
+}
+
+
+.btn-whatsapp {
+display: inline-block;   /* permite ancho/alto y se alinea en línea */
+margin-top: 30px;        /* espacio arriba del botón */
+padding: 16px 35px;      /* espacio interno: vertical y horizontal */
+border: none;            /* sin borde */
+border-radius: 5px;      /* esquinas redondeadas */
+background: #b38763;     /* color de fondo */
+color: white;            /* color del texto */
+font-size: 17px;         /* tamaño de letra */
+cursor: pointer;         /* cursor de mano al pasar */
+text-decoration: none;   /* quita subrayado */
+transition: 0.3s;        /* animación suave en hover */
+}
+
+/*SON LOS BOTONES QUE SE ENCUENTRAN EN LOS CONTENEDORES CARD*/
+.btn-div {
+  display: flex;               /* activa flexbox */
+  align-items: center;         /* centra verticalmente */
+  justify-content: center;     /* centra horizontalmente */
+  margin-top: 30px;
+  padding: 16px 35px;
+  border: none;
+  border-radius: 5px;
+  background: #b38763;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  text-decoration: none;       /* quita subrayado */
+  transition: 0.3s;
+  width: 80%;                  /* ancho relativo */
+  height: 20px;                /* ajusta altura real */
+   margin-top: auto; /* empuja el botón al fondo */
+
+}
+.btn-whatsapp:hover {
+  background: #8d6748;
+}
+
+/*aqui va el codigo de las tarjetas de las prendas */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+.card{
+    background-color:#FAF9F6;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0px 2px 6px rgb(0,0,0,0.2);
+    border: 2px solid transparent; /* sin borde visible por defecto */
+   align-items: stretch;
+
+
+}
+.card:hover {
+  border: 2px solid black; /* aparece el borde negro al pasar el mouse */
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: 0.3s;
+  object-fit: cover; /* recorta sin deformar */
+
+}
+.card img:hover{
+    transform: scale(1.05);
+}
+
+/*ESTA PARTE ES LA DEL FOOTER ACOMODADO*/
+footer {
+  background-color: #DED1B6; /* combina con tu modo claro */
+  padding: 20px 40px;
+  color: #333;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between; /* distribuye en una sola línea */
+  align-items: center;
+}
+
+.footer-logo h2 {
+  font-family: 'Georgia', serif;
+  font-size: 24px;
+  color: #685341;
+  margin: 0;
+}
+
+.footer-contact {
+  display: flex;          /* pone los datos en línea */
+  gap: 20px;              /* espacio entre cada dato */
+  font-size: 14px;
+}
+
+.footer-social {
+  display: flex;          /* íconos en línea */
+  gap: 15px;
+}
+
+.footer-social a {
+  font-size: 20px;
+  color: #685341;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #000;
+}
+
+/*MODALL*/
+/*estilo para la modal*/
+.modal{
+     display: none;
+     position: fixed;
+     z-index: 1000;
+     inset: 0;/*posicioa la ventana modal en los 4 lado*/
+     background-color: rgba(0,0,0,0.9);
+     justify-content: center;
+     align-items: center;
+
+}
+.modal-content{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.modal-content p{
+    
+    color: white;
+   
+
+}
+.modal-imagen{
+    width: 50%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.modal-imagen img{
+    max-width:100% ;
+    max-height: 100%;
+    object-fit: contain;
+    animation: zoom 0.3s ease;
+}
+.cerrar{
+    position: absolute;
+    top: -10px;
+    right: 0;
+    font-size: 45px;
+    color: white;
+    cursor: pointer;
+}
+/* Sección Galería */
+#seccion3 {
+      
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* Centra horizontalmente */
+  justify-content: center; /* Centra verticalmente */
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* Título */
+.titulo-galeria {
+  font-size: 3rem;
+  margin-top: 0;
+
+  font-weight: bold;
+}
+
+/* Galería */
+.galeria {
+  display: flex;
+  width: 100%;
+  height: 500px;
+  position: relative; /* Cambié absolute por relative */
+}
+
+.galeria img {
+
+ width: 0;              /* ancho inicial en 0 */
+flex-grow: 1;          /* se expande en flexbox */
+object-fit: cover;     /* recorta para llenar contenedor */
+opacity: .8;           /* transparencia al 80% */
+transition: .5s ease;  /* animación suave en 0.5s */
+}
+
+.galeria img:hover {
+cursor: crosshair;       /* cursor en forma de cruz */
+width: 300px;            /* ancho fijo de 300px */
+opacity: 1;              /* totalmente visible (100%) */
+filter: contrast(120%);  /* aumenta contraste al 120% */
+}
+
+/*para que sea responsive */
+/* EL CODIGO lo copie de un video tutorial que vi */
+
+/* Pantallas medianas (tablets) */
+@media (max-width: 1024px) {
+  .banner-text h1 {
+    font-size: 50px;
+    line-height: 60px;
+  }
+  .banner-text p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .cards, .grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+  }
+  .galeria {
+    height: 350px;
+  }
+}
+
+/* Pantallas pequeñas (móviles) */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column; /* header en columna */
+    align-items: flex-start;
+  }
+  header nav {
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 0;
+  }
+  .banner {
+    height: auto;
+  }
+  .banner-text {
+    position: static; /* texto debajo de la imagen */
+    transform: none;
+    padding: 20px;
+    text-align: center;
+  }
+  .banner-text h1 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  .banner-text p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .cards, .grid {
+    grid-template-columns: 1fr; /* 1 columna */
+  }
+  .card img {
+    height: 200px;
+  }
+  .footer-container {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  .galeria {
+    flex-direction: column;
+    height: auto;
+  }
+  .galeria img {
+    width: 100%;
+    flex-grow: unset;
+    height: 200px;
+  }
+}
+
+/* 📱 Celulares pequeños */
+@media (max-width: 480px) {
+  body {
+    padding-top: 60px; /* más espacio para el header fijo */
+  }
+
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  header nav {
+    flex-direction: column;
+    gap: 8px;
+    margin: 10px 0;
+  }
+
+  .banner-text h1 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .banner-text p {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .banner-text button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .cards, .grid {
+    grid-template-columns: 1fr; /* solo una columna */
+    gap: 15px;
+  }
+
+  .card img {
+    height: 180px; /* imágenes más pequeñas */
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .footer-logo h2 {
+    font-size: 18px;
+  }
+
+  .footer-contact {
+    flex-direction: column;
+    gap: 5px;
+    font-size: 12px;
+  }
+
+  .footer-social a {
+    font-size: 18px;
+  }
+
+  .galeria {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .galeria img {
+    width: 100%;
+    height: 150px;
+    flex-grow: unset;
+  }
+}
+
+/*img de de mi curriculum*/
+.contenedor-img {
+    display: flex;
+    justify-content: center; /* centra horizontal */
+    align-items: center;     /* centra vertical */
+    height: 100vh;           /* ocupa toda la altura de la pantalla */
+}
